@@ -1,0 +1,93 @@
+G
+GOLD SNIPER PRO V5 ICT
+XAUUSD • ICT SCALPING TERMINAL
+DEMO MODE
+GOLD / US DOLLAR
+—
+Latest completed candle • connect API for live market data
+XAUUSD
+M1
+M5
+↻ Refresh
+Load demo data
+GOLDSINPER V1.3.1 • ICT + SCALPING RULE ENGINE
+WAIT
+Waiting for enough candle data
+Signal strength
+—
+
+ENTRY PRICE
+—
+Latest close
+STOP LOSS
+—
+ATR-based estimate
+TAKE PROFIT 1
+—
+Risk : Reward 1:1
+TAKE PROFIT 2
+—
+Risk : Reward 1:2
+XAUUSD Market Chart
+TradingView chart • timeframe follows selection
+TRADINGVIEW LIVE CHART
+
+TRADE PLAN • CALCULATED
+TP1
+—
+TP2
+—
+TP3
+—
+EMA stack (5 / 13 / 34)
+—
+RSI (8)
+—
+MACD / ADX
+—
+ATR (10) / HTF 15m
+—
+ICT Smart Money Concepts
+FVG • IFVG • OB • BOS
+Market structure / BOS
+—
+Fair Value Gap (FVG)
+—
+Inverse FVG (IFVG)
+—
+Order Block (OB)
+—
+ICT bias
+—
+ICT engine: confirmed swing BOS/CHOCH-style break, 3-candle FVG, inverted FVG after invalidation, and last opposing-candle OB before BOS. BUY/SELL requires directional ICT confirmation as well as the M1/M5 trend, momentum and HTF filters. Zones are approximations from the selected candle feed.
+Signal history
+0 records
+TIME
+TF
+SIGNAL
+PRICE
+No signals yet
+TradingView indicator integration
+Open XAUUSD chart and add your uploaded Pine Script in TradingView
+PINE SCRIPT v1.3.1
+The embedded TradingView chart displays the real market chart, but TradingView does not allow a private/local Pine Script to be injected into this external website iframe. To see your exact GOLD SINPER indicator on TradingView, open the chart, open Pine Editor, paste your .pine source, save, and click Add to chart. Create an alert using “Any alert() function call” for its built-in BUY/SELL and TP/SL alerts.
+Open TradingView XAUUSD
+How to add Pine Script
+Market data connection
+Twelve Data API • your key stays in this browser session
+API SETTINGS
+TWELVE DATA API KEY
+SYMBOL
+XAU/USD
+Connect live data
+Clear key
+Telegram signal alerts
+OPTIONAL
+TELEGRAM BOT TOKEN
+TELEGRAM CHAT ID
+
+Enable automatic alerts
+Send test message
+
+Live market data refreshes automatically every 60 seconds; the displayed price is the latest completed candle close, not a tick-by-tick quote. Calculations use completed candles only (anti-repaint). Website signal engine approximates the Scalping preset from your GOLD SINPER v1.3.1: EMA 5/13/34, RSI 8, ATR 10, MACD, ADX, VWAP, 15m HTF alignment, candle quality, pullback/breakout and ICT BOS/FVG/IFVG/OB confluence. It is a browser-side approximation, not a byte-for-byte Pine execution. Live data needs a valid Twelve Data API key and supported XAU/USD feed. Demo candles are simulated, not real signals. Telegram bot credentials are held only in this page session; do not share this HTML file with credentials entered. Browser-to-Telegram alerts are convenient but expose the bot token to this browser. This tool does not place trades.
+GOLD SNIPER PRO • Educational decision-support tool • Always verify signals and manage risk.
