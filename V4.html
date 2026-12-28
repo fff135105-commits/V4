@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Gold Sniper Pro | XAUUSD Signals</title>
+<style>
+:root{--bg:#080d17;--panel:#111a2a;--panel2:#0d1523;--line:#26344a;--muted:#8fa0b8;--text:#edf3ff;--gold:#f4c95d;--green:#22d39a;--red:#ff6474;--blue:#6ca8ff}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 50% -15%,#1b2b45 0,#080d17 55%);color:var(--text);font:14px Inter,system-ui,Segoe UI,Arial,sans-serif}
+.wrap{max-width:1240px;margin:auto;padding:24px}.top{display:flex;align-items:center;justify-content:space-between;gap:16px;margin-bottom:22px}.brand{display:flex;align-items:center;gap:12px}.logo{width:42px;height:42px;border-radius:13px;background:linear-gradient(135deg,#f7d979,#a87519);display:grid;place-items:center;color:#16120a;font-weight:900;font-size:19px}.brand h1{font-size:18px;margin:0;letter-spacing:.08em}.brand small{color:var(--muted);letter-spacing:.16em;font-size:10px}.pill{border:1px solid var(--line);border-radius:99px;padding:8px 12px;color:var(--muted);font-size:12px}.dot{display:inline-block;width:7px;height:7px;border-radius:50%;background:var(--gold);margin-right:7px}
+.hero{display:grid;grid-template-columns:1.35fr .65fr;gap:16px}.panel{background:linear-gradient(145deg,rgba(20,31,49,.96),rgba(13,21,35,.98));border:1px solid var(--line);border-radius:18px;padding:19px;box-shadow:0 12px 35px #0003}.instrument{display:flex;justify-content:space-between;align-items:flex-start;gap:15px}.eyebrow{color:var(--muted);font-size:11px;letter-spacing:.15em;text-transform:uppercase}.price{font-size:36px;font-weight:750;letter-spacing:-.04em;margin:7px 0}.change{color:var(--muted);font-size:12px}.gold{color:var(--gold)}.controls{display:flex;gap:8px;flex-wrap:wrap}.btn,select,input{background:#0a1220;color:var(--text);border:1px solid var(--line);border-radius:10px;padding:10px 13px;font:inherit}.btn{cursor:pointer}.btn.active{background:#293750;border-color:#61789d;color:#fff}.btn.primary{background:var(--gold);color:#191408;border:0;font-weight:700}.signal{height:100%;min-height:160px;display:flex;flex-direction:column;justify-content:space-between}.signalword{font-size:30px;font-weight:850;letter-spacing:.04em;margin:8px 0}.signal.buy .signalword{color:var(--green)}.signal.sell .signalword{color:var(--red)}.signal.wait .signalword{color:var(--gold)}.confidence{height:7px;background:#26344a;border-radius:99px;overflow:hidden;margin-top:10px}.confidence span{display:block;height:100%;width:0;background:var(--gold);border-radius:99px;transition:width .3s}.metrics{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:16px 0}.metric .val{font-size:20px;font-weight:700;margin-top:8px}.metric .sub{color:var(--muted);font-size:11px;margin-top:4px}.main{display:grid;grid-template-columns:1.35fr .65fr;gap:16px}.chartbox{min-height:390px;padding:0;overflow:hidden}.charthead{padding:17px 19px;display:flex;justify-content:space-between;align-items:center}.chartframe{height:330px;border-top:1px solid var(--line)}.chartframe iframe{width:100%;height:100%;border:0}.levels{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}.level{background:#0a1321;border:1px solid var(--line);border-radius:12px;padding:13px}.level b{display:block;font-size:17px;margin-top:7px}.buytxt{color:var(--green)}.selltxt{color:var(--red)}.neutral{color:var(--gold)}.row{display:flex;justify-content:space-between;gap:12px;padding:12px 0;border-bottom:1px solid #223047}.row:last-child{border:0}.muted{color:var(--muted)}.history{width:100%;border-collapse:collapse;margin-top:10px}.history th,.history td{text-align:left;padding:11px 8px;border-bottom:1px solid #243249;font-size:12px}.history th{color:var(--muted);font-weight:500}.settings{display:grid;grid-template-columns:1fr 1fr;gap:10px}.settings label{display:block;color:var(--muted);font-size:11px;margin-bottom:6px}.settings input{width:100%}.notice{color:#b9c6d9;background:#101d30;border:1px solid #2b405f;border-radius:12px;padding:12px;font-size:12px;line-height:1.55;margin-top:14px}.footer{color:#72839c;text-align:center;font-size:11px;padding:22px 0 6px}.tag{font-size:10px;border:1px solid var(--line);padding:5px 8px;border-radius:99px;color:var(--muted)}
+@media(max-width:850px){.hero,.main{grid-template-columns:1fr}.metrics{grid-template-columns:repeat(2,1fr)}.wrap{padding:14px}.price{font-size:30px}.chartbox{min-height:360px}.chartframe{height:300px}}
+@media(max-width:480px){.top{align-items:flex-start}.pill{font-size:10px}.levels{grid-template-columns:1fr 1fr}.settings{grid-template-columns:1fr}.instrument{flex-direction:column}}
+</style>
+</head>
+<body><div class="wrap">
+<header class="top"><div class="brand"><div class="logo">G</div><div><h1>GOLD SNIPER <span class="gold">PRO V5 ICT</span></h1><small>XAUUSD • ICT SCALPING TERMINAL</small></div></div><div class="pill"><span class="dot"></span><span id="connection">DEMO MODE</span></div></header>
+<section class="hero">
+<div class="panel">
+ <div class="instrument"><div><div class="eyebrow">Gold / US Dollar</div><div class="price" id="price">—</div><div class="change" id="priceNote">Latest completed candle • connect API for live market data</div></div><div class="tag">XAUUSD</div></div>
+ <div style="display:flex;justify-content:space-between;align-items:center;margin-top:22px;gap:12px;flex-wrap:wrap"><div class="controls"><button class="btn active" data-tf="1min">M1</button><button class="btn" data-tf="5min">M5</button></div><div class="controls"><button class="btn" id="refresh">↻ Refresh</button><button class="btn primary" id="demo">Load demo data</button></div></div>
+</div>
+<div class="panel signal wait" id="signalPanel"><div><div class="eyebrow">GOLDSINPER v1.3.1 • ICT + Scalping rule engine</div><div class="signalword" id="signal">WAIT</div><div class="muted" id="reason">Waiting for enough candle data</div></div><div><div style="display:flex;justify-content:space-between"><span class="muted">Signal strength</span><b id="strength">—</b></div><div class="confidence"><span id="strengthBar"></span></div></div></div>
+</section>
+<section class="metrics">
+<div class="panel metric"><div class="eyebrow">Entry price</div><div class="val" id="entry">—</div><div class="sub">Latest close</div></div>
+<div class="panel metric"><div class="eyebrow">Stop loss</div><div class="val selltxt" id="sl">—</div><div class="sub">ATR-based estimate</div></div>
+<div class="panel metric"><div class="eyebrow">Take profit 1</div><div class="val buytxt" id="tp1">—</div><div class="sub">Risk : Reward 1:1</div></div>
+<div class="panel metric"><div class="eyebrow">Take profit 2</div><div class="val buytxt" id="tp2">—</div><div class="sub">Risk : Reward 1:2</div></div>
+</section>
+<section class="main">
+<div class="panel chartbox"><div class="charthead"><div><b>XAUUSD Market Chart</b><div class="muted" style="font-size:11px;margin-top:4px">TradingView chart • timeframe follows selection</div></div><span class="tag">TRADINGVIEW LIVE CHART</span></div><div class="chartframe"><iframe id="tv" title="TradingView XAUUSD chart" src="https://s.tradingview.com/widgetembed/?frameElementId=tradingview_chart&symbol=OANDA%3AXAUUSD&interval=1&hidesidetoolbar=1&symboledit=1&saveimage=0&toolbarbg=0b1422&theme=dark&style=1&timezone=Asia%2FPhnom_Penh&withdateranges=1&hideideas=1&studies=%5B%5D&locale=en" allowtransparency="true" scrolling="no"></iframe></div></div>
+<div style="display:grid;gap:16px;align-content:start">
+<div class="panel"><div class="eyebrow" style="margin-bottom:14px">Trade plan • calculated</div><div class="levels"><div class="level"><span class="muted">TP1</span><b class="buytxt" id="tp1b">—</b></div><div class="level"><span class="muted">TP2</span><b class="buytxt" id="tp2b">—</b></div><div class="level"><span class="muted">TP3</span><b class="buytxt" id="tp3">—</b></div></div><div class="row"><span class="muted">EMA stack (5 / 13 / 34)</span><b id="trend">—</b></div><div class="row"><span class="muted">RSI (8)</span><b id="rsi">—</b></div><div class="row"><span class="muted">MACD / ADX</span><b id="macd">—</b></div><div class="row"><span class="muted">ATR (10) / HTF 15m</span><b id="atr">—</b></div></div>
+<div class="panel" id="ictPanel">
+<div style="display:flex;justify-content:space-between;align-items:center;gap:8px;margin-bottom:12px"><b>ICT Smart Money Concepts</b><span class="tag">FVG • IFVG • OB • BOS</span></div>
+<div class="row"><span class="muted">Market structure / BOS</span><b id="ictBos">—</b></div>
+<div class="row"><span class="muted">Fair Value Gap (FVG)</span><b id="ictFvg">—</b></div>
+<div class="row"><span class="muted">Inverse FVG (IFVG)</span><b id="ictIfvg">—</b></div>
+<div class="row"><span class="muted">Order Block (OB)</span><b id="ictOb">—</b></div>
+<div class="row"><span class="muted">ICT bias</span><b id="ictBias">—</b></div>
+<div class="notice" style="margin-top:10px">ICT engine: confirmed swing BOS/CHOCH-style break, 3-candle FVG, inverted FVG after invalidation, and last opposing-candle OB before BOS. BUY/SELL requires directional ICT confirmation as well as the M1/M5 trend, momentum and HTF filters. Zones are approximations from the selected candle feed.</div>
+</div>
+<div class="panel"><div style="display:flex;justify-content:space-between;align-items:center"><b>Signal history</b><span class="tag" id="historyCount">0 records</span></div><table class="history"><thead><tr><th>TIME</th><th>TF</th><th>SIGNAL</th><th>PRICE</th></tr></thead><tbody id="history"><tr><td colspan="4" class="muted">No signals yet</td></tr></tbody></table></div>
+</div></section>
+<section class="panel" style="margin-top:16px"><div style="display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap"><div><b>TradingView indicator integration</b><div class="muted" style="font-size:11px;margin-top:4px">Open XAUUSD chart and add your uploaded Pine Script in TradingView</div></div><span class="tag">PINE SCRIPT v1.3.1</span></div><div class="notice">The embedded TradingView chart displays the real market chart, but TradingView does not allow a private/local Pine Script to be injected into this external website iframe. To see your exact GOLD SINPER indicator on TradingView, open the chart, open Pine Editor, paste your .pine source, save, and click Add to chart. Create an alert using “Any alert() function call” for its built-in BUY/SELL and TP/SL alerts.</div><div style="display:flex;gap:9px;flex-wrap:wrap;margin-top:12px"><button class="btn primary" id="openTradingView">Open TradingView XAUUSD</button><button class="btn" id="pineHelp">How to add Pine Script</button></div></section>
+<section class="panel" style="margin-top:16px"><div style="display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;margin-bottom:15px"><div><b>Market data connection</b><div class="muted" style="font-size:11px;margin-top:4px">Twelve Data API • your key stays in this browser session</div></div><span class="tag">API SETTINGS</span></div>
+<div class="settings"><div><label>TWELVE DATA API KEY</label><input id="apiKey" type="password" placeholder="Paste your API key"></div><div><label>SYMBOL</label><input id="symbol" value="XAU/USD"></div></div>
+<div style="display:flex;gap:9px;flex-wrap:wrap;margin-top:12px"><button class="btn primary" id="connect">Connect live data</button><button class="btn" id="clearKey">Clear key</button></div>
+<div style="margin-top:18px;border-top:1px solid var(--line);padding-top:16px"><div style="display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap"><b>Telegram signal alerts</b><span class="tag">OPTIONAL</span></div><div class="settings" style="margin-top:12px"><div><label>TELEGRAM BOT TOKEN</label><input id="tgToken" type="password" placeholder="123456:ABC…"></div><div><label>TELEGRAM CHAT ID</label><input id="tgChat" placeholder="Your chat ID"></div></div><div style="display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin-top:12px"><label style="display:flex;align-items:center;gap:8px;color:var(--muted);font-size:12px"><input id="tgEnabled" type="checkbox" style="width:auto"> Enable automatic alerts</label><button class="btn" id="tgTest">Send test message</button><span id="tgStatus" class="muted" style="font-size:11px"></span></div></div>
+<div class="notice">Live market data refreshes automatically every 60 seconds; the displayed price is the latest completed candle close, not a tick-by-tick quote. Calculations use completed candles only (anti-repaint). Website signal engine approximates the Scalping preset from your GOLD SINPER v1.3.1: EMA 5/13/34, RSI 8, ATR 10, MACD, ADX, VWAP, 15m HTF alignment, candle quality, pullback/breakout and ICT BOS/FVG/IFVG/OB confluence. It is a browser-side approximation, not a byte-for-byte Pine execution. Live data needs a valid Twelve Data API key and supported XAU/USD feed. Demo candles are simulated, not real signals. Telegram bot credentials are held only in this page session; do not share this HTML file with credentials entered. Browser-to-Telegram alerts are convenient but expose the bot token to this browser. This tool does not place trades.</div></section>
+<div class="footer">GOLD SNIPER PRO • Educational decision-support tool • Always verify signals and manage risk.</div>
+</div>
+<script>
+const $=id=>document.getElementById(id);let tf='1min',candles=[],htfCandles=[],history=[],lastSignal='',live=false;
+const fmt=n=>Number.isFinite(n)?n.toFixed(2):'—';
+function ema(a,p){let k=2/(p+1),out=[];a.forEach((v,i)=>out.push(i? v*k+out[i-1]*(1-k):v));return out}
+function rsi(a,p=14){if(a.length<=p)return 50;let gains=0,loss=0;for(let i=a.length-p;i<a.length;i++){let d=a[i]-a[i-1];if(d>0)gains+=d;else loss-=d}return loss===0?100:100-100/(1+(gains/p)/(loss/p))}
+function atr(cs,p=14){if(cs.length<=p)return 0;let trs=[];for(let i=1;i<cs.length;i++)trs.push(Math.max(cs[i].h-cs[i].l,Math.abs(cs[i].h-cs[i-1].c),Math.abs(cs[i].l-cs[i-1].c)));return trs.slice(-p).reduce((x,y)=>x+y,0)/p}
+function adx(cs,p=14){if(cs.length<p*2+2)return 0;let tr=[],plus=[],minus=[];for(let i=1;i<cs.length;i++){let up=cs[i].h-cs[i-1].h,down=cs[i-1].l-cs[i].l;tr.push(Math.max(cs[i].h-cs[i-1].c,cs[i].l-cs[i-1].c,cs[i].h-cs[i].l));plus.push(up>down&&up>0?up:0);minus.push(down>up&&down>0?down:0)}let dx=[];for(let i=p;i<tr.length;i++){let sum=tr.slice(i-p,i).reduce((a,b)=>a+b,0)||1;let pp=100*plus.slice(i-p,i).reduce((a,b)=>a+b,0)/sum,mm=100*minus.slice(i-p,i).reduce((a,b)=>a+b,0)/sum;dx.push(100*Math.abs(pp-mm)/(pp+mm||1))}return dx.length?dx.slice(-p).reduce((a,b)=>a+b,0)/Math.min(p,dx.length):0}
+let lastSignalBar='';
+async function sendTelegram(text){let token=$('tgToken').value.trim(),chat=$('tgChat').value.trim();if(!token||!chat){$('tgStatus').textContent='Add bot token and chat ID';return false}try{let r=await fetch(`https://api.telegram.org/bot${token}/sendMessage`,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({chat_id:chat,text})});let d=await r.json();if(!d.ok)throw Error(d.description||'Telegram error');$('tgStatus').textContent='Telegram sent ✓';return true}catch(e){$('tgStatus').textContent='Telegram error: '+e.message;return false}}
+
+function calcICT(cs){
+ const n=cs.length,last=n-1,look=2;
+ if(n<12)return {bos:'Not enough data',fvg:'Not found',ifvg:'Not found',ob:'Not found',bias:0,bosDir:0,fvgDir:0,ifvgDir:0,obDir:0};
+ let latestBos={text:'No confirmed break',dir:0,index:-1,pivot:null};
+ // BOS uses confirmed swing pivots only; a close beyond the swing level confirms the break.
+ for(let k=4;k<n;k++){
+   let ph=null,pl=null;
+   for(let j=2;j<k-2;j++){
+     let isH=true,isL=true;
+     for(let d=1;d<=look;d++){
+       if(cs[j].h<=cs[j-d].h||cs[j].h<=cs[j+d].h)isH=false;
+       if(cs[j].l>=cs[j-d].l||cs[j].l>=cs[j+d].l)isL=false;
+     }
+     if(isH)ph={price:cs[j].h,index:j};
+     if(isL)pl={price:cs[j].l,index:j};
+   }
+   if(ph&&cs[k].c>ph.price&&cs[k-1].c<=ph.price)latestBos={text:'Bullish BOS',dir:1,index:k,pivot:ph};
+   if(pl&&cs[k].c<pl.price&&cs[k-1].c>=pl.price)latestBos={text:'Bearish BOS',dir:-1,index:k,pivot:pl};
+ }
+ // Three-candle imbalance: candle 3 does not overlap candle 1.
+ let gap=null;
+ for(let k=2;k<n;k++){
+   if(cs[k].l>cs[k-2].h)gap={dir:1,lo:cs[k-2].h,hi:cs[k].l,index:k};
+   if(cs[k].h<cs[k-2].l)gap={dir:-1,lo:cs[k].h,hi:cs[k-2].l,index:k};
+ }
+ let fvg='No detected FVG',ifvg='None',fvgDir=0,ifvgDir=0,fvgActive=false;
+ if(gap){
+   const invalid=gap.dir===1?cs[last].c<gap.lo:cs[last].c>gap.hi;
+   const touched=cs.slice(gap.index+1).some(c=>gap.dir===1?c.l<=gap.hi:c.h>=gap.lo);
+   fvgActive=!invalid; fvgDir=gap.dir;
+   fvg=(gap.dir===1?'Bullish ':'Bearish ')+(invalid?'inverted':touched?'mitigated / active':'active')+' ['+fmt(gap.lo)+'–'+fmt(gap.hi)+']';
+   if(invalid){ifvgDir=-gap.dir;ifvg=(ifvgDir===1?'Bullish IFVG':'Bearish IFVG')+' ['+fmt(gap.lo)+'–'+fmt(gap.hi)+']';}
+ }
+ // Last opposite candle before the confirmed BOS is the candidate order block.
+ let ob='No recent BOS order block',obZone=null,obDir=0;
+ if(latestBos.index>0){
+   for(let k=latestBos.index-1;k>=Math.max(0,latestBos.index-12);k--){
+     const opposite=latestBos.dir===1?cs[k].c<cs[k].o:cs[k].c>cs[k].o;
+     if(opposite){obZone={lo:cs[k].l,hi:cs[k].h};obDir=latestBos.dir;break;}
+   }
+ }
+ if(obZone)ob=(obDir===1?'Bullish OB ':'Bearish OB ')+'['+fmt(obZone.lo)+'–'+fmt(obZone.hi)+']';
+ const price=cs[last].c;
+ const inGap=!!gap&&price>=gap.lo&&price<=gap.hi;
+ const inOB=!!obZone&&price>=obZone.lo&&price<=obZone.hi;
+ const bullishRetest=(fvgActive&&fvgDir===1&&inGap)||(obDir===1&&inOB);
+ const bearishRetest=(fvgActive&&fvgDir===-1&&inGap)||(obDir===-1&&inOB);
+ const bias=latestBos.dir||(fvgDir&&!ifvgDir?fvgDir:ifvgDir);
+ return {bos:latestBos.text,fvg,ifvg,ob,bias,bosDir:latestBos.dir,fvgDir,ifvgDir,obDir,fvgActive,obZone,inGap,inOB,bullishRetest,bearishRetest};
+}
+
+function calc(){
+ if(candles.length<55)return;
+ const cs=candles,ict=calcICT(cs),closes=cs.map(c=>c.c),opens=cs.map(c=>c.o),e5=ema(closes,5),e13=ema(closes,13),e34=ema(closes,34),rv=rsi(closes,8),av=atr(cs,10),adxv=adx(cs,14),mf=ema(closes,12),ms=ema(closes,26),mac=mf.map((v,i)=>v-ms[i]),msig=ema(mac,9),hist=mac.map((v,i)=>v-msig[i]),i=cs.length-1;
+ const up=e5[i]>e13[i]&&e13[i]>e34[i]&&closes[i]>e34[i],down=e5[i]<e13[i]&&e13[i]<e34[i]&&closes[i]<e34[i];
+ const priorHigh=Math.max(...cs.slice(-6,-1).map(c=>c.h)),priorLow=Math.min(...cs.slice(-6,-1).map(c=>c.l));
+ const bullPull=cs[i].l<=e5[i]&&cs[i].c>e5[i]&&cs[i].c>cs[i].o,bearPull=cs[i].h>=e5[i]&&cs[i].c<e5[i]&&cs[i].c<cs[i].o;
+ const bullBreak=cs[i].c>priorHigh&&cs[i-1].c<=priorHigh,bearBreak=cs[i].c<priorLow&&cs[i-1].c>=priorLow;
+ const range=Math.max(cs[i].h-cs[i].l,0.00001),body=Math.abs(cs[i].c-cs[i].o),closePos=(cs[i].c-cs[i].l)/range;
+ const bullCandle=cs[i].c>cs[i].o&&body>=av*.12&&closePos>=.65,bearCandle=cs[i].c<cs[i].o&&body>=av*.12&&closePos<=.35;
+ const bullRsi=rv>50&&rv<75&&rv>rsi(closes.slice(0,-1),8),bearRsi=rv<50&&rv>25&&rv<rsi(closes.slice(0,-1),8);
+ const bullMac=hist[i]>0&&hist[i]>=hist[i-1],bearMac=hist[i]<0&&hist[i]<=hist[i-1];
+ const dm=calcDmi(cs,14),reqAdx=tf==='1min'?16:18;
+ const hasVol=cs.some(c=>c.v>0),vols=cs.slice(-20).map(c=>c.v||0),volAvg=vols.reduce((a,b)=>a+b,0)/Math.max(vols.length,1),volOk=!hasVol||(cs[i].v>volAvg*1.2);
+ const vw=vwapSession(cs),vwapOkBuy=cs[i].c>vw,vwapOkSell=cs[i].c<vw;
+ const htf=htfCandles.length>=35?ema(htfCandles.map(c=>c.c),5).at(-1)>ema(htfCandles.map(c=>c.c),13).at(-1)?1:-1:0;
+ const htfBuy=htf===1,htfSell=htf===-1;
+ let bullScore=(e5[i]>e13[i]?1:0)+(cs[i].c>e34[i]?1:0)+(rv>50&&rv<75?1:0)+(hist[i]>0?1:0)+(mac[i]>msig[i]?1:0)+(vwapOkBuy?1:0)+(volOk?1:0)+(dm.adx>20&&dm.plus>dm.minus?1:0)+(htfBuy?1.5:0)+(cs[i].c>e5[i]?0.5:0);
+ let bearScore=(e5[i]<e13[i]?1:0)+(cs[i].c<e34[i]?1:0)+(rv<50&&rv>25?1:0)+(hist[i]<0?1:0)+(mac[i]<msig[i]?1:0)+(vwapOkSell?1:0)+(volOk?1:0)+(dm.adx>20&&dm.minus>dm.plus?1:0)+(htfSell?1.5:0)+(cs[i].c<e5[i]?0.5:0);
+ const required=tf==='1min'?16:18;
+ const ictBull=ict.bosDir===1||ict.ifvgDir===1||ict.bullishRetest;
+ const ictBear=ict.bosDir===-1||ict.ifvgDir===-1||ict.bearishRetest;
+ if(ictBull)bullScore+=1.0; if(ictBear)bearScore+=1.0;
+ const buyOk=up&&(bullPull||bullBreak)&&bullCandle&&bullRsi&&bullMac&&dm.adx>=required&&dm.plus>dm.minus&&vwapOkBuy&&htfBuy&&ictBull&&bullScore>=5;
+ const sellOk=down&&(bearPull||bearBreak)&&bearCandle&&bearRsi&&bearMac&&dm.adx>=required&&dm.minus>dm.plus&&vwapOkSell&&htfSell&&ictBear&&bearScore>=5;
+ const side=buyOk?'STRONG BUY':sellOk?'STRONG SELL':'WAIT',strength=Math.min(100,Math.round(Math.max(bullScore,bearScore)/10*100));
+ const price=cs[i].c,dir=side==='STRONG SELL'?-1:1;
+ // Structure stop from recent swing with ATR buffer, matching the source indicator's Scalping preset.
+ const swingLow=Math.min(...cs.slice(-11).map(c=>c.l)),swingHigh=Math.max(...cs.slice(-11).map(c=>c.h));
+ let sl=side==='STRONG SELL'?Math.min(price+av*.8,swingHigh+av*.2):Math.max(price-av*.8,swingLow-av*.2);
+ if(Math.abs(price-sl)<av*.5)sl=price-dir*av*.5;
+ const risk=Math.abs(price-sl),tp1=price+dir*risk,tp2=price+dir*risk*2,tp3=price+dir*risk*3;
+ $('ictBos').textContent=ict.bos;$('ictBos').className=ict.bos.includes('Bullish')?'buytxt':ict.bos.includes('Bearish')?'selltxt':'neutral';
+ $('ictFvg').textContent=ict.fvg;$('ictFvg').className=ict.fvg.includes('Bullish')?'buytxt':ict.fvg.includes('Bearish')?'selltxt':'neutral';
+ $('ictIfvg').textContent=ict.ifvg;$('ictIfvg').className=ict.ifvg.includes('Bullish')?'buytxt':ict.ifvg.includes('Bearish')?'selltxt':'neutral';
+ $('ictOb').textContent=ict.ob;$('ictOb').className=ict.ob.includes('Bullish')?'buytxt':ict.ob.includes('Bearish')?'selltxt':'neutral';
+ $('ictBias').textContent=ict.bias===1?'BULLISH':ict.bias===-1?'BEARISH':'NEUTRAL';$('ictBias').className=ict.bias===1?'buytxt':ict.bias===-1?'selltxt':'neutral';
+ $('price').textContent=fmt(price);$('entry').textContent=fmt(price);$('trend').textContent=up?'BULLISH':down?'BEARISH':'MIXED';$('trend').className=up?'buytxt':down?'selltxt':'neutral';$('rsi').textContent=fmt(rv);$('macd').textContent=`${hist[i]>=0?'MACD +':'MACD −'} / ADX ${fmt(dm.adx)}`;$('macd').className=hist[i]>=0?'buytxt':'selltxt';$('atr').textContent=`${fmt(av)} / ${htf===1?'BULL':htf===-1?'BEAR':'NO DATA'}`;
+ $('signal').textContent=side;$('signalPanel').className='panel signal '+(side==='STRONG BUY'?'buy':side==='STRONG SELL'?'sell':'wait');$('reason').textContent=side==='STRONG BUY'?'Trend + momentum + HTF + BOS / IFVG / FVG-OB retest confirmed':side==='STRONG SELL'?'Bear trend + momentum + HTF + BOS / IFVG / FVG-OB retest confirmed':'Waiting: trend, momentum, HTF and ICT structure must align';$('strength').textContent=strength+'%';$('strengthBar').style.width=strength+'%';
+ $('sl').textContent=fmt(sl);$('tp1').textContent=fmt(tp1);$('tp2').textContent=fmt(tp2);$('tp1b').textContent=fmt(tp1);$('tp2b').textContent=fmt(tp2);$('tp3').textContent=fmt(tp3);$('priceNote').textContent=(live?'Live completed candles • ':'Demo candles • ')+tf.toUpperCase()+' • '+new Date().toLocaleTimeString();
+ let barKey=String(cs[i].t||i);if((side==='STRONG BUY'||side==='STRONG SELL')&&barKey!==lastSignalBar){history.unshift({time:new Date().toLocaleTimeString(),tf:tf.toUpperCase(),side:side==='STRONG BUY'?'BUY':'SELL',price});history=history.slice(0,8);renderHistory();lastSignalBar=barKey;if($('tgEnabled').checked&&live){sendTelegram(`GOLD SINPER v1.3.1 ICT SCALPING\n${side} • XAUUSD ${tf.toUpperCase()}\nEntry: ${fmt(price)}\nSL: ${fmt(sl)}\nTP1: ${fmt(tp1)}\nTP2: ${fmt(tp2)}\nTP3: ${fmt(tp3)}\nScore: ${fmt(side==='STRONG BUY'?bullScore:bearScore)} / 10\nICT: ${ict.bos} | ${ict.fvg} | ${ict.ifvg} | ${ict.ob}\nConfirmed candle only. Verify in TradingView.`)}}
+}
+function calcDmi(cs,p=14){if(cs.length<p+2)return {plus:0,minus:0,adx:0};let tr=[],pd=[],md=[];for(let j=1;j<cs.length;j++){let u=cs[j].h-cs[j-1].h,d=cs[j-1].l-cs[j].l;tr.push(Math.max(cs[j].h-cs[j].l,Math.abs(cs[j].h-cs[j-1].c),Math.abs(cs[j].l-cs[j-1].c)));pd.push(u>d&&u>0?u:0);md.push(d>u&&d>0?d:0)}let dx=[],pl=0,mi=0,tl=0;for(let j=0;j<tr.length;j++){if(j<p){pl+=pd[j];mi+=md[j];tl+=tr[j]}else{pl=pl-pl/p+pd[j];mi=mi-mi/p+md[j];tl=tl-tl/p+tr[j]}if(j>=p-1){let P=100*pl/(tl||1),M=100*mi/(tl||1);dx.push({P,M,D:100*Math.abs(P-M)/(P+M||1)})}}let recent=dx.slice(-p),last=recent.at(-1)||{P:0,M:0,D:0};return {plus:last.P,minus:last.M,adx:recent.reduce((a,b)=>a+b.D,0)/Math.max(recent.length,1)}}
+function vwapSession(cs){let today=new Date().toISOString().slice(0,10),num=0,den=0;for(const c of cs){let day=new Date(c.t||Date.now()).toISOString().slice(0,10);if(day===today&&c.v>0){num+=((c.h+c.l+c.c)/3)*c.v;den+=c.v}}return den?num/den:cs.at(-1).c}
+
+function renderHistory(){$('historyCount').textContent=history.length+' records';$('history').innerHTML=history.length?history.map(x=>`<tr><td>${x.time}</td><td>${x.tf}</td><td class="${x.side==='BUY'?'buytxt':'selltxt'}">${x.side}</td><td>${fmt(x.price)}</td></tr>`).join(''):'<tr><td colspan="4" class="muted">No signals yet</td></tr>'}
+function demoData(){let p=2620;candles=[];let step=tf==='1min'?60000:300000;for(let i=0;i<120;i++){let drift=i<65?.10:-.035,move=(Math.random()-.48)*1.8+drift;p+=move;let o=p-move*.4,c=p,h=Math.max(o,c)+Math.random()*.65,l=Math.min(o,c)-Math.random()*.65;candles.push({o,h,l,c,v:100+Math.random()*100,t:Date.now()-(120-i)*step-step})}htfCandles=[];live=false;$('connection').textContent='DEMO MODE';calc()}
+async function loadLive(){let key=$('apiKey').value.trim(),symbol=$('symbol').value.trim();if(!key){alert('Enter your Twelve Data API key first.');return}try{$('connection').textContent='CONNECTING';let url=`https://api.twelvedata.com/time_series?symbol=${encodeURIComponent(symbol)}&interval=${tf}&outputsize=150&timezone=UTC&apikey=${encodeURIComponent(key)}`;let res=await fetch(url),data=await res.json();if(!res.ok||data.status==='error'||!data.values)throw Error(data.message||'No candle data returned');let step=tf==='1min'?60000:300000,now=Date.now();candles=data.values.reverse().map(v=>({o:+v.open,h:+v.high,l:+v.low,c:+v.close,v:+(v.volume||0),t:Date.parse(v.datetime.replace(' ','T')+'Z')})).filter(c=>Number.isFinite(c.t)&&c.t+step<=now);let hres=await fetch(`https://api.twelvedata.com/time_series?symbol=${encodeURIComponent(symbol)}&interval=15min&outputsize=100&timezone=UTC&apikey=${encodeURIComponent(key)}`),hd=await hres.json();htfCandles=(hd.values||[]).reverse().map(v=>({o:+v.open,h:+v.high,l:+v.low,c:+v.close,v:+(v.volume||0),t:Date.parse(v.datetime.replace(' ','T')+'Z')})).filter(c=>Number.isFinite(c.t)&&c.t+900000<=now);if(candles.length<55)throw Error('Not enough completed candles yet');live=true;$('connection').textContent='LIVE DATA • CLOSED CANDLES';calc()}catch(e){$('connection').textContent='DATA ERROR';alert('Could not load live data: '+e.message+'\nCheck API key, symbol, plan and candle timezone.');}}
+document.querySelectorAll('[data-tf]').forEach(b=>b.addEventListener('click',()=>{tf=b.dataset.tf;document.querySelectorAll('[data-tf]').forEach(x=>x.classList.toggle('active',x===b));$('tv').src=`https://s.tradingview.com/widgetembed/?frameElementId=tradingview_chart&symbol=OANDA%3AXAUUSD&interval=${tf==='1min'?'1':'5'}&hidesidetoolbar=1&symboledit=1&saveimage=0&toolbarbg=0b1422&theme=dark&style=1&timezone=Asia%2FPhnom_Penh&withdateranges=1&hideideas=1&locale=en`;if(live)loadLive();else demoData()}));
+$('openTradingView').onclick=()=>window.open('https://www.tradingview.com/chart/?symbol=OANDA%3AXAUUSD','_blank');$('pineHelp').onclick=()=>alert('In TradingView: open Pine Editor → paste your GOLD_SINPER_XAUUSD_SCALPING_v1.3.0 Pine file → Save → Add to chart. Then create an alert and choose Any alert() function call.');$('refresh').onclick=()=>live?loadLive():demoData();$('demo').onclick=demoData;$('connect').onclick=loadLive;$('clearKey').onclick=()=>{$('apiKey').value='';$('connection').textContent='DEMO MODE'};$('tgTest').onclick=()=>sendTelegram('GOLD SNIPER PRO test message ✓\nTelegram connection is working.');
+demoData();setInterval(()=>{if(live)loadLive()},60000);
+</script></body></html>
